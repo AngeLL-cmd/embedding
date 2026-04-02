@@ -1,0 +1,12 @@
+<?php
+
+/**
+ * Copia este archivo como params-local.php (mismo directorio) y pon tu token.
+ * params-local.php está en .gitignore y no se sube a GitHub.
+ *
+ * cp params-local.php.example params-local.php
+ */
+
+return [
+    'huggingFaceApiToken' => 'hf_TU_TOKEN_AQUI',
+];
